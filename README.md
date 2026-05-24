@@ -80,7 +80,7 @@ Two-phase RandomizedSearchCV:
 - Output: submission.csv
 
 ## How to Run
-1. Open the notebook: 23f2001083-notebook-t12026 (21).ipynb
+1. Open the notebook: notebook.ipynb
 2. Update data paths if running locally (Kaggle paths are in the notebook).
 3. Run cells top to bottom.
 
